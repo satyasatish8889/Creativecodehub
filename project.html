@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Creative Code Hub</title>
+  <meta name="description" content="Real-time projects across tech, creative and business at Creative Code Hub — build a portfolio with mentor guidance." />
+  <link rel="canonical" href="https://creativecodehub.in/project.html" />
+  <link rel="icon" type="image/png" href="images/logo/cc-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .pg-hero{padding:calc(var(--nav-h) + 64px) 0 56px;background:linear-gradient(135deg,var(--brand-50),var(--bg-subtle));}
+    [data-theme="dark"] .pg-hero{background:linear-gradient(135deg,#0f172a,#131c2e);}
+    .pg-hero h1{margin:12px 0;} .pg-hero p{max-width:640px;}
+    .pg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+    .pg-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:24px;box-shadow:var(--sh-sm);transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease);}
+    .pg-card:hover{transform:translateY(-3px);box-shadow:var(--sh-lg);}
+    .pg-card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--brand-100);color:var(--brand-700);margin-bottom:14px;font-size:1.1rem;}
+    .pg-card h3{font-size:1.1rem;margin-bottom:8px;} .pg-card p{font-size:.95rem;color:var(--text-muted);margin-bottom:14px;}
+    .pg-card a.more{font-weight:600;color:var(--brand-600);text-decoration:none;}
+    .qform{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:start;}
+    @media(max-width:820px){.qform{grid-template-columns:1fr;}}
+    .qbox{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);padding:32px;box-shadow:var(--sh-md);}
+    .qbox label{display:block;font-weight:600;font-size:.9rem;margin:16px 0 6px;}
+    .qbox input,.qbox select,.qbox textarea{width:100%;padding:12px 14px;border:1px solid var(--border-strong);border-radius:var(--r-md);background:var(--bg);color:var(--text);font:inherit;}
+    .qbox input:focus,.qbox select:focus,.qbox textarea:focus{outline:2px solid var(--brand-500);border-color:transparent;}
+    .qbox .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;} @media(max-width:520px){.qbox .row2{grid-template-columns:1fr;}}
+    .qbox .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;}
+    .qnote{display:none;margin-top:16px;padding:12px 14px;border-radius:var(--r-md);background:var(--brand-50);color:var(--brand-800);font-size:.92rem;}
+    .qinfo li{list-style:none;display:flex;gap:12px;margin-bottom:16px;} .qinfo ul{padding:0;margin:0;}
+    .qinfo i{color:var(--brand-600);margin-top:4px;width:18px;}
+  </style>
+</head>
+<body>
+  <header class="navbar-x">
+    <div class="container-x nav-inner">
+      <a href="index.html" class="brand" aria-label="Creative Code Hub home">
+        <img src="images/logo/cc-logo.png" alt="Creative Code Hub" />
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" >Home</a>
+        <a href="tech-hub.html">Tech Hub</a>
+        <a href="creative-hub.html">Creative Hub</a>
+        <a href="business-hub.html">Business Hub</a>
+        <a href="career-prep.html">Career Prep</a>
+        <a href="career-connect.html">Career Connect</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <span class="sun">☀️</span><span class="moon">🌙</span>
+        </button>
+        <a href="https://lms.creativecodehub.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <i class="fas fa-rocket"></i> LMS Portal
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="pg-hero">
+    <div class="container-x">
+      <span class="eyebrow">Real-Time Projects</span>
+      <h1>Build things that actually exist.</h1>
+      <p>Work on real products with real deadlines and mentor feedback — and finish with a portfolio that stands up in interviews.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;">
+        <a href="quote.html?service=project" class="btn btn-primary btn-lg"><i class="fas fa-paper-plane"></i> Start a project</a>
+        <a href="career-connect.html" class="btn btn-ghost btn-lg">Join an internship</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container-x">
+      <div class="head-left"><span class="eyebrow">Project areas</span><h2>Pick a track and start building.</h2></div>
+      <div class="pg-grid">
+      <div class="pg-card"><div class="ic"><i class="fas fa-code"></i></div><h3>Web &amp; Software Projects</h3><p>Full-stack apps, dashboards and APIs built with modern stacks, reviewed by mentors.</p><a class="more" href="tech-hub.html">Explore Tech Hub →</a></div>
+      <div class="pg-card"><div class="ic"><i class="fas fa-brain"></i></div><h3>AI &amp; Data Projects</h3><p>Machine learning, NLP and analytics projects with real datasets.</p><a class="more" href="tech-hub.html#ai">See AI tracks →</a></div>
+      <div class="pg-card"><div class="ic"><i class="fas fa-film"></i></div><h3>Creative &amp; Animation Projects</h3><p>Animation shorts, VFX shots, motion graphics and game prototypes for your portfolio.</p><a class="more" href="creative-hub.html">Explore Creative Hub →</a></div>
+      <div class="pg-card"><div class="ic"><i class="fas fa-chart-line"></i></div><h3>Business &amp; Research Projects</h3><p>MBA / BBA projects, market studies, financial models and research papers.</p><a class="more" href="business-hub.html">Explore Business Hub →</a></div>
+      <div class="pg-card"><div class="ic"><i class="fas fa-briefcase"></i></div><h3>Internship Projects</h3><p>Work on live tasks with industry mentors as part of our internship programs.</p><a class="more" href="career-connect.html">Explore Internships →</a></div>
+      <div class="pg-card"><div class="ic"><i class="fas fa-laptop-code"></i></div><h3>LMS Project Tracking</h3><p>Submit assignments and track project progress on the CCHub LMS.</p><a class="more" href="https://lms.creativecodehub.in" target="_blank" rel="noopener">Open LMS →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-x">
+    <div class="container-x">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-row">
+            <img src="images/logo/cc-logo.png" alt="Creative Code Hub" />
+            <strong>Creative Code Hub</strong>
+          </div>
+          <p style="max-width: 340px;">
+            A learning and career development platform — technical, creative and
+            business education with internships and placement support.
+          </p>
+          <div style="display:flex; gap:12px; margin-top:16px;">
+            <a href="#" class="theme-toggle" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="theme-toggle" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="theme-toggle" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="theme-toggle" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div>
+          <h5>Hubs</h5>
+          <ul>
+            <li><a href="tech-hub.html">Tech Hub</a></li>
+            <li><a href="creative-hub.html">Creative Hub</a></li>
+            <li><a href="business-hub.html">Business Hub</a></li>
+            <li><a href="career-prep.html">Career Prep</a></li>
+            <li><a href="career-connect.html">Career Connect</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Company</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="project.html">Projects</a></li>
+            <li><a href="career.html">Careers</a></li>
+            <li><a href="quote.html">Contact</a></li>
+            <li><a href="https://lms.creativecodehub.in" target="_blank" rel="noopener">LMS Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Kakinada &amp; Visakhapatnam, AP</li>
+            <li><i class="fas fa-phone"></i> +91 70757 75888</li>
+            <li><i class="fas fa-phone"></i> +91 70939 47788</li>
+            <li><i class="fas fa-envelope"></i> info@creativecodehub.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">
+        <span>© 2025 Creative Code Hub. All rights reserved.</span>
+        <span>ISO 9001:2015 Certified · Made in Andhra Pradesh 🇮🇳</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-social" id="floatingSocial">
+    <div class="social-toggle" id="socialToggle">
+      <img src="images/logo/cc-logo.png" alt="Social menu" />
+    </div>
+    <div class="social-links">
+      <a href="https://wa.me/917075779888" target="_blank" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/creativecodehub" target="_blank" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/yourpage" target="_blank" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://maps.app.goo.gl/8tZUZKWh3uiPoUWJ9" target="_blank" class="location" aria-label="Location"><i class="fas fa-location-dot"></i></a>
+    </div>
+  </div>
+
+  <a href="https://wa.me/917075779888" target="_blank" class="whatsapp-left" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  
+  <div class="floating-social" id="floatingSocial">
+    <div class="social-toggle" id="socialToggle">
+      <img src="images/logo/cc-logo.png" alt="Social menu" />
+    </div>
+    <div class="social-links">
+      <a href="https://wa.me/917075779888" target="_blank" rel="noopener" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/creativecodehub" target="_blank" rel="noopener" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://maps.app.goo.gl/8tZUZKWh3uiPoUWJ9" target="_blank" rel="noopener" class="location" aria-label="Location"><i class="fas fa-location-dot"></i></a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
