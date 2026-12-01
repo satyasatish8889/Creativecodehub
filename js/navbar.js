@@ -4,7 +4,7 @@ function loadNavbar() {
     <nav class="navbar navbar-expand-lg navbar-light fixed-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <img src="images/logo/cc-hub-logo.png" alt="Creative Code Hub">
+                <img src="images/logo/cc-logo.png" alt="Creative Code Hub">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -12,8 +12,8 @@ function loadNavbar() {
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="internship.html">Internship</a></li>
-                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="career-connect.html">Internship</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tech-hub.html">Courses</a></li>
                     <li class="nav-item"><a class="nav-link" href="project.html">Projects</a></li>
                     <li class="nav-item dropdown">
                         <a class="nav-link" href="about.html" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -28,7 +28,7 @@ function loadNavbar() {
                     </li>
                     <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
                 </ul>
-                <a href="login.html" class="cc-hub-cta-btn ">LMS Access</a>
+                <a href="https://lms.creativecodehub.in" target="_blank" rel="noopener" class="cc-hub-cta-btn ">LMS Access</a>
             </div>
         </div>
     </nav>`;
